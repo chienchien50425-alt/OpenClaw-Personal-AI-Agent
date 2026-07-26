@@ -1,4 +1,9 @@
 # OpenClaw-Personal-AI-Agent
+
+<div align="center">
+  <img width="300" alt="image" src="https://github.com/user-attachments/assets/723b095f-72c5-4109-b306-9ac0a7685467" />
+</div>
+
 A self-hosted, autonomous AI agent built on the OpenClaw framework. It runs on a free-tier AWS EC2 instance, is powered by Google Gemini Flash, and is controlled through WhatsApp.
 
 It does two things for me: it teaches me one data-visualization concept each morning at 7am (box plot, histogram, and so on), and it keeps my calendar in sync by reading my event emails and creating the matching Google Calendar events upon my request.
